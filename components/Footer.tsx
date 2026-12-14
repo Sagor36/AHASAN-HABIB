@@ -2,7 +2,7 @@ import React from 'react';
 
 const Footer: React.FC = () => {
   const socials = [
-    { name: 'Facebook', icon: 'fab fa-facebook-f', href: 'https://www.facebook.com/profile.php?id=61595580085307' },
+    { name: 'Facebook', icon: 'fab fa-facebook-f', href: 'https://www.facebook.com/xn.DigitalGrowth' },
     { name: 'Instagram', icon: 'fab fa-instagram', href: 'https://www.instagram.com/xn.ahasanhabib/?hl=en' },
     { name: 'Twitter', icon: 'fab fa-x-twitter', href: 'https://twitter.com/' },
     { name: 'LinkedIn', icon: 'fab fa-linkedin-in', href: 'https://www.linkedin.com/in/md-ahasan-habib-39b8a3418' },
